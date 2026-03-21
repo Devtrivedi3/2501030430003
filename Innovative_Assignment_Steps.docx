@@ -1,0 +1,37 @@
+Step-by-Step Documentation for Innovative Assignment
+
+
+
+
+1. Repository Creation
+- I created a Git repository named after my enrollment number.
+- Inside the repository, I created two folders:
+  - Figma: For Figma design files and screenshots.
+  - Code: For all website source code.
+
+2. Figma Prototype Design
+- I designed a website prototype in Figma, following the assignment requirements.
+- The prototype includes at least 8–10 screens, covering all main pages and features of the website.
+- I exported the Figma screens and saved them in the Figma folder of the repository.
+
+3. Website Development
+- I developed the website using the following technologies:
+  - HTML: For the structure of the web pages.
+  - CSS: For styling, located in code/css/style.css.
+  - JavaScript: For interactivity, with scripts in code/js/.
+  - Bootstrap: For responsive design and UI components.
+  - jQuery: For simplified JavaScript operations (if used).
+- The website includes the following pages:
+  - index.html, budgets.html, expenses.html, history.html, income.html, reports.html, settings.html
+- All code files are organized in the Code folder, with subfolders for CSS and JS.
+
+4. Code Upload
+- I uploaded all website source code files to the Code folder in the repository.
+- The folder structure is as follows:
+  - code/
+    - HTML files
+    - css/style.css
+    - js/ (JavaScript files)
+    - Other assets as needed
+
+
